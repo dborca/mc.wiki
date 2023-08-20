@@ -34,6 +34,14 @@ Widget (including command-line, but some keys are superseded/disabled):
 Listbox Widget:
     C-s  M-s                    start quick search
 
+Menu Widget:
+    C-b <left>                  go to left menu
+    C-f <right>                 go to right menu
+    C-n <down> <enter>          drop menu (if not dropped)
+    <enter>                     execute command (if dropped)
+    C-n <down>                  go to next entry (if dropped)
+    C-p <up>                    go to previous entry
+
 ==============================================
 
 Editor/common:
@@ -194,6 +202,7 @@ Viewer/common:
     r                           return to marker (can be preceded by 0-9)
     F                           toggle follow mode
     C-t                         select codepage
+    M-=                         evaluate
     t                           {internal use}
 
 Viewer/hexview:
