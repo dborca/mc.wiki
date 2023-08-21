@@ -323,6 +323,7 @@ Commander:
     C-x,C-s                     edit symlink
     C-x,i                       info
     C-x,q                       quick view
+    C-x,e                       quick edit
     C-x,h                       add to hotlist
     C-x,!                       external panelize
     C-x,j                       background jobs
